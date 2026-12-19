@@ -8,4 +8,4 @@ A 2D hybrid platform-brawler based on the drawings of August Spangler.
 
 Art & Story by August Spangler • Directed by August & Corey Spangler • Built by AI
 
-Play: https://hirammcknoxt.github.io/backrooms-brawl/
+Play: https://thestoicopposition.github.io/backrooms-brawl/
